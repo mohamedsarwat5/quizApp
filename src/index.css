@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body{
+  height: 100dvh;
+  background-image: linear-gradient(#d8c7ff, #1900dc);
+  font-family: poppins, sans-serif;
+  @apply p-5 flex items-center justify-center
+}
+ul li {
+  @apply flex items-center h-[45px] lg:h-[60px] pl-[15px] border border-[#686868] rounded-md mb-5 lg:text-[20px] cursor-pointer
+}
